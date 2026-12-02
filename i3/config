@@ -32,6 +32,8 @@ exec --no-startup-id xautolock \
     -locker "i3lock -c 000000 && systemctl suspend"
 
 
+bindsym $mod+i exec --no-startup-id i3lock -c 0B1F2A
+
 # Use pactl to adjust volume in PulseAudio.
 set $refresh_i3status killall -SIGUSR1 i3status
 
